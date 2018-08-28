@@ -1,5 +1,7 @@
 # Goal of this project
 
+Provide an easy rampup to developers in the need of jumping into vue LOB applications development.
+
 # Samples to create
 
 ## 00 Hello Typescript
