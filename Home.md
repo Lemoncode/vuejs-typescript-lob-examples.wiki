@@ -34,7 +34,7 @@ Search for a vue grid component
 
 Here it seems that everybody is using axios, we could hit a typicode rest entry maybe.
 
-## 07 Loading indicator
+## 07 Loading indicator
 
 Check what offers vue for this, if not implementing a vue-promise tracker using a mixin or base class could be interesting and not a big deal developing (pending unit tests here)
 
