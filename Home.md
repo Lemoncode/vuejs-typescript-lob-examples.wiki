@@ -30,7 +30,7 @@ Display a table (using vue repeat directive).
 
 Search for a vue grid component
 
-## 05 Http calls
+## 06 Http calls
 
 Here it seems that everybody is using axios, we could hit a typicode rest entry maybe.
 
@@ -38,7 +38,7 @@ Here it seems that everybody is using axios, we could hit a typicode rest entry 
 
 Check what offers vue for this, if not implementing a vue-promise tracker using a mixin or base class could be interesting and not a big deal developing (pending unit tests here)
 
-##08 Storing global info
+## 08 Storing global info
 
 How to use vuex, create a fake login dialog and store the user name and role, and show it in the second page.
 
