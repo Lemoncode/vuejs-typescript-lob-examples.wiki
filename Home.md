@@ -22,7 +22,7 @@ Import vuetify, create and add new "whatever" form (we have to search for the ri
 
 Validate the form (we could use here lc-form-validation)
 
-## 04 Table
+## 04 Table
 
 Display a table (using vue repeat directive).
 
