@@ -10,7 +10,7 @@ Launch the project using the cli, remove the initial markup and just add a hello
 
 The guide of this sample will include the steps to create the project from scratch.
 
-## 01 Page Navigation
+## 01 Page Navigation
 
 Implement two pages (SPA), navigate from A to B, no params, then Id param (master detail)
 
