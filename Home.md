@@ -20,6 +20,8 @@ Taking as starting point the table we have previously created, fill it with data
 
 ## 02 Navigation
 
+Let's add a pencil icon to each of the table rows, when clicking on that pencil it will navigate to a edit user page.
+
 ## 03 Forms
 
 Import vuetify, create and add new "whatever" form (we have to search for the right API source to create this, maybe tipycode will serve us to search for a business sample.
