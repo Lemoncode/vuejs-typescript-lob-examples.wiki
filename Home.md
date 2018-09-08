@@ -18,25 +18,15 @@ Display a table (material design, vuetify) displaying harcoding data
 
 Taking as starting point the table we have previously created, fill it with data coming from a rest-api
 
-## 02 Forms
+## 02 Navigation
+
+## 03 Forms
 
 Import vuetify, create and add new "whatever" form (we have to search for the right API source to create this, maybe tipycode will serve us to search for a business sample.
 
-## 03 Form Validation
+## 04 Form Validation
 
 Validate the form (we could use here lc-form-validation)
-
-## 04 Table
-
-Display a table (using vue repeat directive).
-
-## 05 Grid
-
-Search for a vue grid component
-
-## 06 Http calls
-
-Here it seems that everybody is using axios, we could hit a typicode rest entry maybe.
 
 ## 07 Loading indicator
 
