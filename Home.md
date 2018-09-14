@@ -22,23 +22,28 @@ Taking as starting point the table we have previously created, fill it with data
 
 Let's add a pencil icon to each of the table rows, when clicking on that pencil it will navigate to a edit user page.
 
-## 03 Forms
+## 03 Forms v-model
 
 Import vuetify, create and add new "whatever" form (we have to search for the right API source to create this, maybe tipycode will serve us to search for a business sample.
 
-## 04 Form Validation
+## 04 Forms one way
+
+Start from 03 forms v-mode, migrate to one way data flow.
+
+
+## 05 Form Validation
 
 Validate the form (we could use here lc-form-validation)
 
-## 07 Loading indicator
+## 06 Loading indicator
 
 Check what offers vue for this, if not implementing a vue-promise tracker using a mixin or base class could be interesting and not a big deal developing (pending unit tests here)
 
-## 08 Storing global info
+## 07 Storing global info
 
 How to use vuex, create a fake login dialog and store the user name and role, and show it in the second page.
 
-## 09 Unit testing
+## 08 Unit testing
 
 Test logic and components and vuex
 
